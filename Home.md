@@ -4,7 +4,7 @@
 3. `cp customize.example.py customize.py`
 4. `vi customize.py`
 按实际情况修改 管理员邮箱,基础目录,基础目录所在磁盘
-5. 执行命令
+5. 进入gpanel目录执行命令
 ```
 ./install/ubuntu_19.04.sh
 ./cronadd.sh
